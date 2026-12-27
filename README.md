@@ -89,7 +89,7 @@ Private (unlisted) songs of your own also need your Suno session - add it under 
 
 ## Features
 
-![Suno Downloader](docs/screenshots/01-main.png)
+![Suno Downloader](docs/screenshots/en/cover.webp)
 
 - **One link, the whole batch** - song · playlist · profile · Explore page; the app scans the page and shows you the list to pick from.
 - **Pick exactly what you want** - search the scanned list, select all / deselect, and songs you already have are tagged **Downloaded** so you don't grab them twice.
@@ -110,7 +110,7 @@ Private (unlisted) songs of your own also need your Suno session - add it under 
 
 ### 🔗 Link &amp; scan
 
-![Main window](docs/screenshots/01-main.png)
+![Main window](docs/screenshots/en/main.webp)
 
 Paste any of these into the box at the top left, then press **Scan** (**Cancel scan** stops it):
 
@@ -123,13 +123,13 @@ Paste any of these into the box at the top left, then press **Scan** (**Cancel s
 
 ### ✅ Select songs
 
-![Select songs](docs/screenshots/02-scan.png)
+![Select songs](docs/screenshots/en/scan.webp)
 
 The list opens with everything ticked. Type in the search box to narrow it, use **Select all / Deselect**, and note the green **Downloaded** tag - those songs are already in your history. **Download N** sends the selection to the queue.
 
 ### ⬇️ Download queue
 
-![Queue](docs/screenshots/03-queue.png)
+![Queue](docs/screenshots/en/queue.webp)
 
 **Start** begins downloading; **Pause** stops pulling new songs but finishes the running ones; **Stop** cancels everything. Each row shows a progress bar, percentage, size and length, and lets you **Preview** the song, **Show in folder**, or **Retry** a failed row (**Retry failed** does them all). **Clear finished** tidies up completed rows.
 
@@ -144,7 +144,7 @@ On the left, before you start:
 
 ### 🍪 Suno cookies
 
-![Cookies](docs/screenshots/04-cookies.png)
+![Cookies](docs/screenshots/en/cookies.webp)
 
 Your own unlisted songs need your Suno session. Open **Suno cookies**, paste, and press **Import pasted**. Accepted: Netscape `cookies.txt` (browser-extension export), JSON from a Cookie-Editor style extension, or a raw header string such as `__session=abc; other=1`. The row underneath shows the domain, how many cookies were stored, and a green **signed in** tag when a real session cookie is present - without one, private songs will fail.
 
@@ -164,7 +164,7 @@ Flip the switch on and downloads rotate through the saved list, a different prox
 
 ### 🕘 History
 
-![History](docs/screenshots/06-history.png)
+![History](docs/screenshots/en/history.webp)
 
 **History** (top right) lists everything you've downloaded - cover, artist, title, size, date - with a search box. It is also what the *Downloaded* tag reads from, so scanning the same playlist twice won't waste your time. **Clear history** empties the list; your music files are untouched.
 

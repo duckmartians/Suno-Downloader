@@ -89,7 +89,7 @@ Bài riêng tư (không công khai) của chính bạn cần thêm phiên đăng
 
 ## Tính năng
 
-![Suno Downloader](docs/screenshots/01-main.png)
+![Suno Downloader](docs/screenshots/vi/cover.webp)
 
 - **Một link, cả loạt bài** - bài lẻ · playlist · hồ sơ · trang khám phá; app tự quét rồi đưa danh sách cho bạn chọn.
 - **Chọn đúng bài muốn** - tìm trong danh sách vừa quét, chọn tất / bỏ chọn, bài đã có được gắn nhãn **Đã tải** để khỏi tải trùng.
@@ -110,7 +110,7 @@ Bài riêng tư (không công khai) của chính bạn cần thêm phiên đăng
 
 ### 🔗 Dán link &amp; quét
 
-![Cửa sổ chính](docs/screenshots/01-main.png)
+![Cửa sổ chính](docs/screenshots/vi/main.webp)
 
 Dán một trong các dạng sau vào ô trên cùng bên trái rồi bấm **Quét bài** (**Huỷ quét** để dừng):
 
@@ -123,13 +123,13 @@ Dán một trong các dạng sau vào ô trên cùng bên trái rồi bấm **Qu
 
 ### ✅ Chọn bài để tải
 
-![Chọn bài](docs/screenshots/02-scan.png)
+![Chọn bài](docs/screenshots/vi/scan.webp)
 
 Danh sách mở ra là đã tick sẵn tất cả. Gõ vào ô tìm để lọc, dùng **Chọn tất cả / Bỏ chọn**, và để ý nhãn xanh **Đã tải** - đó là những bài đã có trong lịch sử. **Tải N bài** đẩy các bài đã chọn vào hàng đợi.
 
 ### ⬇️ Hàng đợi tải
 
-![Hàng đợi](docs/screenshots/03-queue.png)
+![Hàng đợi](docs/screenshots/vi/queue.webp)
 
 **Bắt đầu tải** để chạy; **Tạm dừng** không kéo bài mới nhưng bài đang tải vẫn xong; **Dừng hẳn** huỷ tất cả. Mỗi dòng có thanh tiến độ, phần trăm, dung lượng và thời lượng, cùng các nút **Nghe thử**, **Mở thư mục**, và **Tải lại** cho dòng lỗi (**Thử lại bài lỗi** làm hết một lượt). **Xoá bài đã xong** dọn các dòng đã hoàn tất.
 
@@ -144,7 +144,7 @@ Danh sách mở ra là đã tick sẵn tất cả. Gõ vào ô tìm để lọc,
 
 ### 🍪 Cookie Suno
 
-![Cookie](docs/screenshots/04-cookies.png)
+![Cookie](docs/screenshots/vi/cookies.webp)
 
 Bài không công khai của chính bạn cần phiên đăng nhập Suno. Mở **Cookie Suno**, dán vào rồi bấm **Nạp cookie đã dán**. Nhận `cookies.txt` chuẩn Netscape (xuất từ tiện ích trình duyệt), JSON từ tiện ích kiểu Cookie-Editor, hoặc chuỗi header thô như `__session=abc; other=1`. Dòng bên dưới cho biết tên miền, đã lưu bao nhiêu cookie, và nhãn xanh **đã đăng nhập** khi có cookie phiên thật - không có thì bài riêng tư sẽ tải lỗi.
 
@@ -164,7 +164,7 @@ Gạt công tắc để bật - mỗi bài dùng một proxy khác, xoay vòng t
 
 ### 🕘 Lịch sử
 
-![Lịch sử](docs/screenshots/06-history.png)
+![Lịch sử](docs/screenshots/vi/history.webp)
 
 Nút **Lịch sử** ở góc trên phải liệt kê mọi bài đã tải - ảnh bìa, nghệ sĩ, tên bài, dung lượng, ngày - kèm ô tìm. Đây cũng là nguồn của nhãn *Đã tải*, nên quét lại cùng một playlist sẽ không mất công tải trùng. **Xoá lịch sử** chỉ dọn danh sách, file nhạc vẫn còn nguyên.
 
