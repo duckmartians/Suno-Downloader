@@ -1,6 +1,6 @@
-<h1 align="center">Suno Downloader</h1>
+<h1 align="center">Suno Downloader: Tải nhạc Suno về máy ở chất lượng gốc</h1>
 
-<p align="center"><b>Ứng dụng máy tính tải nhạc từ suno.com ở chất lượng gốc - một bài, cả playlist, một hồ sơ hay trang khám phá, kèm ảnh bìa, và mọi tệp đều được kiểm tra trước khi báo xong.</b></p>
+<p align="center"><b>Tải nhạc Suno về máy ở chất lượng gốc - một link cho một bài, cả playlist, cả hồ sơ hay trang khám phá.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -8,16 +8,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-mac-arm64.dmg"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-mac-intel.dmg"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-setup.exe"><img alt="Suno Downloader: Tải về Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-mac-arm64.dmg"><img alt="Suno Downloader: Tải về Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Suno-Downloader/releases/latest/download/Suno-Downloader-mac-intel.dmg"><img alt="Suno Downloader: Tải về Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/suno-downloader/"><img alt="Trang web" src="https://img.shields.io/badge/Trang%20web-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/suno-downloader/"><img alt="Suno Downloader - Tải nhạc Suno về máy ở chất lượng gốc" src="docs/screenshots/vi/cover.webp" width="860"></a></p>
+
+Ứng dụng tải nhạc suno.com ở chất lượng gốc: dán link bài, playlist, hồ sơ hoặc trang khám phá rồi tải cả loạt. Xuất MP3, AAC, Opus, FLAC, WAV kèm ảnh bìa.
+
+**Hướng dẫn đầy đủ, ảnh và video: [duckspace.net/suno-downloader](https://duckspace.net/suno-downloader/)**
 
 ---
 
-## Cài đặt
+## Bắt đầu
 
-### Bước 1 - Chọn đúng bản cho máy của bạn
+### Tải về
 
 Mở bản phát hành mới nhất ở **[Releases](https://github.com/duckmartians/Suno-Downloader/releases/latest)** rồi tải tệp đúng với máy:
 
@@ -35,7 +42,7 @@ Mở bản phát hành mới nhất ở **[Releases](https://github.com/duckmart
 
 Không cần cài thêm gì: FFmpeg và trình duyệt nền đã đi kèm trong ứng dụng - không cần Chrome.
 
-### Bước 2 - Cài đặt
+### Cài đặt
 
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
@@ -55,121 +62,91 @@ Không cần cài thêm gì: FFmpeg và trình duyệt nền đã đi kèm trong
    ```bash
    xattr -dr com.apple.quarantine "/Applications/Suno Downloader.app"
    ```
-   Rồi mở lại app.
+   Rồi mở lại ứng dụng.
 
 </details>
 
-### Bước 3 - Đăng nhập &amp; mua gói Suno
+### Các bước đầu tiên
 
-**Quét và tải cần gói Suno còn hạn - không có bản miễn phí.** Mở ứng dụng và đăng nhập bằng Google. Chưa có gói thì bạn vẫn xem và thiết lập mọi thứ được; bấm **Mua gói** trên thanh tiêu đề để xem thời hạn, giá và thanh toán ngay trong ứng dụng. Gói Suno là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn.
+1. **Dán link Suno rồi quét** - Đăng nhập Google bằng tài khoản của bạn đang có gói Suno, dán link suno.com và bấm Quét bài - ứng dụng tự cuộn trang để nạp đủ danh sách.
+2. **Chọn bài &amp; định dạng** - Chọn những bài cần tải (bài đã có được gắn nhãn Đã tải để khỏi tải trùng); định dạng, bitrate và số bài tải cùng lúc nằm ngay cột bên trái.
+3. **Bấm Tải ngay** - Nhạc và ảnh bìa lưu vào Music/Suno Downloader; mỗi tệp được kiểm tra toàn vẹn trước khi báo xong.
 
-Gói nào cũng mở toàn bộ tính năng. Một tài khoản dùng **một máy tại một thời điểm** - đăng nhập máy khác thì máy cũ tự đăng xuất. Ngày hết hạn hiện ở trang **Tài khoản** và **Cài đặt**, kèm nút **Gia hạn**.
-
-Ứng dụng **tự kiểm tra bản mới** lúc mở và mỗi 12 giờ, chỉ tải khi bạn bấm **Cập nhật ngay** (bấm số phiên bản trên thanh tiêu đề, hoặc vào **Cài đặt**). Bộ cài mới được so với mã băm SHA-256 do GitHub công bố; tệp hỏng hay bị sửa sẽ không bao giờ được chạy. Trên Windows bộ cài chạy luôn; trên macOS tệp `.dmg` mới mở ra để bạn kéo ứng dụng vào Applications lần nữa.
-
----
-
-## Lần chạy đầu tiên
-
-1. **Mở ứng dụng và đăng nhập bằng Google.**
-2. **Nạp cookie Suno** ở trang **Tài khoản**. Bài công khai có thể tải không cần cookie; bài riêng tư và bài Suno chỉ cho nghe thử thì cần.
-3. **Dán link Suno** vào ô trên cùng bên trái trang **Tải nhạc** - một bài, playlist, hồ sơ hay trang khám phá - rồi bấm **Quét bài**. Trang nhiều bài mất khoảng 30 giây vì ứng dụng tự cuộn để nạp hết.
-4. **Chọn bài** trong danh sách hiện ra (đã chọn sẵn tất cả), rồi bấm **Tải ngay N bài**, hoặc **Thêm N bài** để đưa vào bảng và tải sau.
-5. Bài nào xong thì bấm ▶ để nghe, hoặc biểu tượng thư mục để mở trong Finder / Explorer.
+[Xem video hướng dẫn](https://www.youtube.com/watch?v=_SU46sa3h_k)
 
 ---
 
 ## Tính năng
 
-![Suno Downloader](docs/screenshots/vi/cover.webp)
+### Một link, cả loạt bài
 
-- **Một link, cả loạt bài** - bài lẻ · playlist · hồ sơ · trang khám phá; ứng dụng tự quét rồi đưa danh sách cho bạn chọn.
-- **Chọn đúng bài muốn** - tìm, chọn tất cả, giữ chuột kéo qua nhiều dòng; bài đã có được gắn nhãn **Đã tải**, bấm **Bỏ N bài đã tải** là bỏ chọn hết.
-- **Tải ngay hoặc tải sau** - tải luôn, hoặc thêm bài trước rồi bấm **Bắt đầu tải** khi sẵn sàng. **Tạm dừng** và **Dừng hẳn** là hai nút riêng.
-- **Định dạng &amp; bitrate** - MP3, AAC, Opus (đúng âm thanh của Suno, không chuyển đổi), FLAC, WAV - xem [Định dạng](#định-dạng).
-- **Tải 1-5 bài cùng lúc**, mỗi dòng có ảnh bìa, phần trăm, dung lượng và thời lượng.
-- **Kiểm tra từng tệp** - thiếu đoạn, bị lặp hay sai thời lượng thì **báo lỗi** kèm lý do, không bao giờ lặng lẽ lưu nửa bài. Rớt mạng thì ứng dụng tự thử lại trước.
-- **Giữ nguyên bảng tải** - đóng ứng dụng giữa chừng, lần sau mở lại các bài vẫn còn; bấm **Bắt đầu tải** để chạy tiếp.
-- **Trình phát sẵn có** - nghe bài đã tải ngay trong ứng dụng.
-- **Ảnh bìa** lưu cạnh bài hát, cùng tên.
-- **Cookie cho bài riêng tư** - dán `cookies.txt` chuẩn Netscape, JSON từ tiện ích trình duyệt hay chuỗi header thô `a=1; b=2`; ứng dụng cho biết đó là tài khoản Suno nào và **đã đăng nhập** hay chưa. Ứng dụng không tự đọc kho cookie của trình duyệt.
-- **Kho proxy** - dán proxy kiểu nào cũng được, kiểm tra tất cả, rồi xoay vòng cả kho hoặc dùng một cái cố định.
-- **Lịch sử tải** - mọi bài đã tải, có ô tìm; cũng là nguồn của nhãn *Đã tải*.
-- **Giao diện sáng và tối, 6 ngôn ngữ** - English · Tiếng Việt · 简体中文 · Español · Русский · العربية (viết phải→trái).
+Nhận link bài lẻ `suno.com/song/…`, playlist, hồ sơ `suno.com/@tên` hoặc trang `suno.com/explore`. Trang nhiều bài mất khoảng 30 giây vì ứng dụng phải tự cuộn để nạp hết; bấm Huỷ quét để dừng.
+
+<img alt="Suno Downloader: Một link, cả loạt bài" src="docs/screenshots/vi/main.webp" width="760">
+
+### Chọn bài sau khi quét
+
+Danh sách mở ra với mọi bài đã được chọn sẵn: gõ để lọc, giữ chuột kéo để chọn nhiều dòng. Bài đã có trong lịch sử mang nhãn **Đã tải**, bấm một nút là bỏ chọn hết.
+
+<img alt="Suno Downloader: Chọn bài sau khi quét" src="docs/screenshots/vi/scan.webp" width="760">
+
+### Bảng tải có kiểm soát
+
+**Bắt đầu tải / Tạm dừng / Dừng hẳn** tách riêng, tải 1-5 bài cùng lúc. Lọc theo bài đang chờ, đang tải, xong hay lỗi; bài lỗi ghi rõ lý do. Đóng ứng dụng giữa chừng, lần sau mở lại bảng vẫn còn.
+
+<img alt="Suno Downloader: Bảng tải có kiểm soát" src="docs/screenshots/vi/queue.webp" width="760">
+
+### Định dạng và thư mục lưu
+
+MP3 320/256/192/128 (mặc định), AAC `.m4a`, Opus, FLAC, WAV. Opus giữ đúng âm thanh Suno phát, không mã hoá lại. Chọn thư mục lưu, lưu ảnh bìa cạnh bài hát, giao diện sáng hoặc tối.
+
+<img alt="Suno Downloader: Định dạng và thư mục lưu" src="docs/screenshots/vi/settings.webp" width="760">
+
+### Kiểm tra toàn vẹn từng tệp
+
+Ứng dụng đọc lại cấu trúc tệp và so tổng thời lượng; tệp thiếu hay hỏng sẽ bị báo lỗi chứ không lặng lẽ lưu nửa bài. Rớt mạng hoặc trình duyệt nền bị sập giữa chừng thì tự thử lại, tối đa 3 lần.
+
+### Cookie Suno cho bài riêng tư
+
+Dán `cookies.txt` chuẩn Netscape, JSON từ tiện ích như [Cookie Exporter](https://duckspace.net/cookie-exporter/) hoặc chuỗi header thô; ứng dụng cho biết đó là tài khoản nào và **đã đăng nhập** hay chưa. Ứng dụng không tự đọc kho cookie của trình duyệt.
+
+<img alt="Suno Downloader: Cookie Suno cho bài riêng tư" src="docs/screenshots/vi/cookies.webp" width="760">
+
+### Lịch sử tải
+
+Mọi bài đã tải kèm ảnh bìa, nghệ sĩ, dung lượng, ngày tải và ô tìm kiếm - đây cũng là nguồn của nhãn Đã tải. Xoá lịch sử chỉ dọn danh sách, tệp nhạc vẫn còn.
+
+<img alt="Suno Downloader: Lịch sử tải" src="docs/screenshots/vi/history.webp" width="760">
+
+### Kho proxy
+
+Dán danh sách proxy HTTP, HTTPS hoặc SOCKS5, kiểm tra tất cả và xoá proxy lỗi bằng một nút. Xoay vòng cả kho hoặc dùng một proxy cố định.
+
+<img alt="Suno Downloader: Kho proxy" src="docs/screenshots/vi/proxy.webp" width="760">
 
 ---
 
-## Các trang
+## Các gói
 
-### 🔗 Dán link &amp; quét
+Một gói duy nhất, theo thời hạn, không tự gia hạn. Gói Suno là gói riêng, tách khỏi Plus/Max của G-Labs Studio. Xem giá và thanh toán ngay trong ứng dụng.
 
-![Cửa sổ chính](docs/screenshots/vi/main.webp)
-
-Dán một trong các dạng sau vào ô trên cùng bên trái rồi bấm **Quét bài** (**Huỷ quét** để dừng):
-
-| Link | Kết quả |
+| Gói | Bao gồm |
 |---|---|
-| `https://suno.com/song/<id>` | đúng bài đó |
-| `https://suno.com/playlist/<id>` | mọi bài trong playlist |
-| `https://suno.com/@<tên>` | các bài của hồ sơ đó |
-| `https://suno.com/explore` | những bài trên trang khám phá |
+| **Gói Suno** | Quét bài, playlist, hồ sơ, trang khám phá · MP3, AAC, Opus, FLAC, WAV · Cookie, kho proxy, lịch sử tải · 1 máy tại một thời điểm |
 
-### ✅ Chọn bài để tải
+---
 
-![Chọn bài](docs/screenshots/vi/scan.webp)
+## Yêu cầu và thông tin
 
-Danh sách mở ra là đã chọn sẵn tất cả. Gõ vào ô tìm để lọc, bấm **Chọn tất cả / Bỏ chọn**, hoặc giữ chuột kéo xuống để chọn nhiều dòng. Nhãn **Đã tải** là bài đã có trong lịch sử; **Bỏ N bài đã tải** sẽ bỏ chọn chúng. **Tải ngay N bài** chạy luôn, **Thêm N bài** chỉ đưa vào bảng.
-
-### ⬇️ Hàng đợi tải
-
-![Hàng đợi](docs/screenshots/vi/queue.webp)
-
-**Bắt đầu tải** để chạy; **Tạm dừng** không lấy bài mới nhưng bài đang tải vẫn xong; **Dừng hẳn** huỷ tất cả. Lọc theo **Đang chờ / Đang tải / Xong / Lỗi** hoặc tìm theo tên. Dòng đã xong có nút nghe, mở thư mục và xoá khỏi bảng; dòng lỗi ghi rõ lý do và có nút **Tải lại**. Nút **⋯** chứa lịch sử tải, mở thư mục, thử lại mọi bài lỗi và xoá các bài đã xong.
-
-Định dạng, bitrate, số bài tải cùng lúc và thư mục lưu nằm ngay cột bên trái, đổi được mà không cần mở Cài đặt.
-
-### ⚙️ Cài đặt
-
-![Cài đặt](docs/screenshots/vi/settings.webp)
-
-- **Ngôn ngữ** và **giao diện** (sáng, tối hoặc theo hệ thống).
-- **Thư mục lưu** - mặc định `Music/Suno Downloader`.
-- **Định dạng** và **bitrate** - xem [Định dạng](#định-dạng).
-- **Lưu ảnh bìa cạnh bài hát** - ghi ảnh bìa cạnh tệp nhạc, cùng tên.
-- **Số bài tải cùng lúc** - 1 đến 5. Mỗi bài chạy một cửa sổ trình duyệt ẩn riêng nên RAM tăng theo số bài; 1-2 là đủ cho đa số máy.
-- **Gói sử dụng**, **cập nhật** và liên kết cộng đồng.
-
-### 👤 Tài khoản &amp; cookie Suno
-
-![Tài khoản](docs/screenshots/vi/cookies.webp)
-
-Bấm **Nạp cookie Suno**, dán vào rồi bấm **Nạp cookie**. Nhận `cookies.txt` chuẩn Netscape, JSON từ tiện ích cookie như [Cookie Exporter](https://duckspace.net/cookie-exporter/), hoặc chuỗi header thô như `__session=abc; other=1`. Dòng bên dưới cho biết tài khoản Suno, số cookie, và **Đã đăng nhập** khi có phiên thật - không có thì bài riêng tư sẽ tải lỗi. Email được che một phần; bấm biểu tượng mắt để hiện.
-
-### 🌐 Proxy
-
-![Kho proxy](docs/screenshots/vi/proxy.webp)
-
-Tuỳ chọn. Ở trang **Tài khoản**, mở **Kho proxy** rồi bấm **Thêm proxy**, mỗi dòng một cái. Nhận HTTP, HTTPS và SOCKS5, đặt tên được:
-
-```
-203.0.113.24:8080
-user:pass@198.51.100.7:3128
-US 1 | socks5://user:pass@192.0.2.55:1080
-```
-
-**Kiểm tra tất cả** thử với `suno.com` (hoặc trang bạn tự đặt) và cho xoá proxy lỗi bằng một nút. Sau đó chọn ở cột **Proxy** của tài khoản Suno: không dùng, xoay vòng cả kho, hoặc một proxy cố định.
-
-### 🕘 Lịch sử
-
-![Lịch sử](docs/screenshots/vi/history.webp)
-
-Mở từ nút **⋯** phía trên bảng: mọi bài đã tải - ảnh bìa, nghệ sĩ, tên bài, độ dài, dung lượng, ngày - kèm ô tìm. Đây cũng là nguồn của nhãn *Đã tải*, nên quét lại cùng một playlist sẽ không mất công tải trùng. **Xoá lịch sử** chỉ dọn danh sách, tệp nhạc vẫn còn nguyên.
-
-### 🌍 Ngôn ngữ
-
-![Giao diện phải→trái (العربية)](docs/screenshots/07-rtl-arabic.png)
-
-Giao diện có English, Tiếng Việt, 简体中文, Español, Русский và العربية; chọn tiếng Ả Rập thì toàn bộ bố cục chuyển sang viết phải→trái.
+| | |
+|---|---|
+| **Hệ điều hành** | Windows x64 · macOS Apple Silicon · macOS Intel |
+| **Cần cài thêm** | Không - FFmpeg và trình duyệt nền đã kèm trong ứng dụng, không cần Chrome |
+| **Tài khoản** | Tài khoản của bạn (đăng nhập Google) có gói Suno còn hạn; bài riêng tư cần thêm cookie đăng nhập suno.com |
+| **Máy** | Mỗi bài đang tải là một cửa sổ trình duyệt ẩn nên RAM tăng theo số bài tải cùng lúc; 1-2 bài hợp với đa số máy |
+| **Ngôn ngữ** | 6 ngôn ngữ: English, Tiếng Việt, 简体中文, Español, Русский, العربية (viết phải→trái) |
+| **Phiên bản** | [Xem bản mới nhất trên GitHub](https://github.com/duckmartians/Suno-Downloader/releases/latest) · ứng dụng tự báo khi có bản mới |
+| **Lưu ý khi cài** | Windows: bộ cài đã ký số, nhà phát hành DUCKMARTIANS (nếu SmartScreen vẫn hiện với bản mới, bấm *More info → Run anyway*); macOS chuột phải → *Open* lần đầu. |
 
 ---
 
@@ -221,3 +198,59 @@ Mọi thứ bạn chỉnh - thư mục, số bài tải cùng lúc, định dạ
 ---
 
 <sub>Suno Downloader là công cụ độc lập, không liên kết hay được Suno, Inc. bảo trợ. Chỉ tải nội dung bạn có quyền sử dụng và tuân thủ điều khoản của Suno.</sub>
+
+---
+
+## Câu hỏi thường gặp
+
+**Tải được những link nào?**<br>
+Bài lẻ (`suno.com/song/…`), playlist (`suno.com/playlist/…`), hồ sơ (`suno.com/@tên`) và trang khám phá `suno.com/explore`.
+
+**Chất lượng có bằng bản gốc không?**<br>
+Chọn **Opus** để giữ đúng âm thanh Suno phát, không mã hoá lại. MP3, AAC, FLAC, WAV là bản chuyển đổi - hợp nhiều máy nghe hơn nhưng không thể hay hơn bản gốc.
+
+**Có bản dùng thử miễn phí không?**<br>
+Không - quét và tải cần gói Suno còn hạn. Chưa có gói thì bạn vẫn mở ứng dụng xem và thiết lập được; có thể mua gói 1 tháng để dùng thử.
+
+**Bài riêng tư báo "không tải được dữ liệu âm thanh"?**<br>
+Bài đó cần phiên đăng nhập Suno - hãy nạp cookie ở trang Tài khoản rồi tải lại.
+
+**Báo "Mới tải được 40% bài"?**<br>
+Mạng bị rớt giữa chừng; ứng dụng cố ý không lưu tệp thiếu. Bấm **Tải lại** ở dòng đó.
+
+**Dùng được mấy máy?**<br>
+Một máy tại một thời điểm - đăng nhập trên máy khác thì máy cũ tự đăng xuất.
+
+**Nhạc và dữ liệu nằm ở đâu?**<br>
+Nhạc ở `Music/Suno Downloader` (đổi được). Cài đặt, lịch sử, cookie ở thư mục dữ liệu ứng dụng trên máy bạn. Máy chủ bản quyền chỉ dùng để kiểm tra gói - xem [Chính sách quyền riêng tư](https://duckspace.net/privacy.html#vi).
+
+**macOS báo ứng dụng hỏng / không mở được?**<br>
+Ứng dụng chưa ký với Apple. Lần đầu chuột phải → *Open*, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/Suno Downloader.app"`.
+
+**Xem giá và thanh toán ở đâu?**<br>
+Xem giá và mua ngay trong ứng dụng. Ngày hết hạn gói hiện ở trang Tài khoản và Cài đặt, kèm nút Gia hạn.
+
+**Có hoàn tiền không?**<br>
+Có, trong 24 giờ đầu tiên sau khi thanh toán. Chi tiết ở [Chính sách hoàn tiền](https://duckspace.net/refunds.html#vi).
+
+---
+
+## Tài liệu
+
+- [Hướng dẫn chi tiết](docs/GUIDE.vi.md): từng trang, từng tuỳ chọn và mẹo dùng
+
+---
+
+## Công cụ khác
+
+- [G-Labs Music Forge](https://duckspace.net/music-forge/)
+- [G-Labs Video Downloader](https://duckspace.net/video-downloader/)
+- [G-Labs Voice Studio](https://duckspace.net/voice-studio/)
+- [G-Labs Studio](https://duckspace.net/g-labs-studio/)
+- [Xem mọi ứng dụng](https://duckspace.net/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>Suno Downloader là công cụ độc lập, không liên kết và không được Suno, Inc. tài trợ hoặc xác nhận. "Suno" là thương hiệu của chủ sở hữu. Chỉ tải nội dung bạn có quyền sử dụng và tuân thủ điều khoản của Suno.</sub>
