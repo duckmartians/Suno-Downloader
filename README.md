@@ -106,6 +106,8 @@ MP3 320/256/192/128 (default), AAC `.m4a`, Opus, FLAC, WAV. Opus keeps exactly t
 
 The app re-reads the file structure and checks the total length; anything missing or broken is reported as an error instead of silently saving half a song. If the connection drops or the background browser crashes, the song is retried automatically, up to 3 times.
 
+<img alt="Suno Downloader: Every file verified" src="docs/screenshots/en/verify.webp" width="760">
+
 ### Suno cookies for private songs
 
 Paste a Netscape `cookies.txt`, JSON from an extension such as [Cookie Exporter](https://duckspace.net/en/cookie-exporter/), or a raw header string; the app shows which account it is and whether it is **signed in**. It never reads your browser's cookie store on its own.

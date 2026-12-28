@@ -106,6 +106,8 @@ MP3 320/256/192/128 (mặc định), AAC `.m4a`, Opus, FLAC, WAV. Opus giữ đ�
 
 Ứng dụng đọc lại cấu trúc tệp và so tổng thời lượng; tệp thiếu hay hỏng sẽ bị báo lỗi chứ không lặng lẽ lưu nửa bài. Rớt mạng hoặc trình duyệt nền bị sập giữa chừng thì tự thử lại, tối đa 3 lần.
 
+<img alt="Suno Downloader: Kiểm tra toàn vẹn từng tệp" src="docs/screenshots/vi/verify.webp" width="760">
+
 ### Cookie Suno cho bài riêng tư
 
 Dán `cookies.txt` chuẩn Netscape, JSON từ tiện ích như [Cookie Exporter](https://duckspace.net/cookie-exporter/) hoặc chuỗi header thô; ứng dụng cho biết đó là tài khoản nào và **đã đăng nhập** hay chưa. Ứng dụng không tự đọc kho cookie của trình duyệt.
